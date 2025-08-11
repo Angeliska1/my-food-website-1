@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <header class="flex items-center justify-between px-10 py-4">
+    <div class="leading-tight">
+      <h1 class="italic font-bold text-[30px] text-gray-700">Delicious</h1>
+      <span class="tracking-[0.3em] text-xs text-gray-400 uppercase">Food Blog</span>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto mt-10 px-4">
+    <h2 id="recipe-name" class="text-3xl font-bold text-center mb-6">Loading...</h2>
+
+    <div class="bg-gray-100 p-6 rounded-lg shadow-md mb-8">
+      <h3 class="text-xl font-semibold mb-2">Ingredients</h3>
+      <ul id="recipe-ingredients" class="list-disc list-inside text-gray-700 space-y-1">
+        <!-- Ingredients will be inserted here -->
+      </ul>
+    </div>
+
+    <div class="bg-gray-100 p-6 rounded-lg shadow-md">
+      <h3 class="text-xl font-semibold mb-2">Instructions</h3>
+      <p id="recipe-instructions" class="text-gray-700 leading-relaxed">
+        <!-- Instructions will go here -->
+      </p>
+    </div>
+  </main>
+
+  <script src="recipe.js"></script>
+</body>
+</html>
